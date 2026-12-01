@@ -1,29 +1,21 @@
 /* Dardashe shared web theme.
-   Tokens mirror the mobile app's design system (global.css): Rubik type,
-   brand-blue accents, soft white cards, app gradient canvas, dark-mode parity. */
+   Colors come from the app's global.css through the generated tokens.css; this file
+   only names them for the website and adds web-only type, radii and shadows. */
 
+@import url("tokens.css");
 @import url("https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap");
 
 :root {
-  --brand-primary: 196 100% 30%;
-  --brand-strong: 195 100% 28%;
-  --title-accent: var(--brand-primary);
+  --brand-primary: var(--color-brand-primary);
+  --brand-strong: var(--color-brand-strong);
+  --title-accent: var(--color-title-accent);
 
-  --canvas: 0 0% 100%;
-  --card: 0 0% 100%;
-  --panel-soft: 194 79% 94%;
-  --text-strong: 0 0% 13%;
-  --text-subtle: 199 20% 34%;
-  --separator: 203 12% 84%;
-  --border-control: 196 100% 30%;
-
-  --surface-gradient-start: 194 73% 65%;
-  --surface-gradient-end: 194 73% 90%;
-  --surface-gradient: linear-gradient(
-    to bottom,
-    hsl(var(--surface-gradient-start)),
-    hsl(var(--surface-gradient-end))
-  );
+  --card: var(--color-surface-card);
+  --panel-soft: var(--color-panel-surface-default);
+  --text-strong: var(--color-text-strong);
+  --text-subtle: var(--color-text-subtle);
+  --separator: var(--color-separator-subtle);
+  --border-control: var(--color-border-control);
 
   --radius-card: 24px;
   --radius-md: 16px;
@@ -37,20 +29,6 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --brand-primary: 196 100% 62%;
-    --brand-strong: 195 100% 56%;
-    --title-accent: var(--brand-primary);
-
-    --canvas: 202 24% 14%;
-    --card: 240 9% 12%;
-    --panel-soft: 202 25% 18%;
-    --text-strong: 0 0% 96%;
-    --text-subtle: 240 5% 70%;
-    --separator: 220 10% 32%;
-    --border-control: 196 100% 62%;
-
-    --surface-gradient-start: 202 26% 20%;
-    --surface-gradient-end: 202 24% 14%;
     --shadow-surface: 0 10px 24px rgba(0, 0, 0, 0.28);
     --shadow-card: 0 24px 48px rgba(0, 0, 0, 0.38);
   }
