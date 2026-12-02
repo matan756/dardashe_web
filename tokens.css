@@ -70,6 +70,9 @@
   --color-session-path-17: 267 32% 59%;
   --color-session-path-18: 256 35% 59%;
   --color-session-path-19: 248 38% 56%;
+  --action-primary-fg: 0 0% 100%;
+  --action-tile-bg: var(--color-surface-card);
+  --action-tile-fg: 196 100% 30%;
   --surface-gradient-start: 194 73% 65%;
   --surface-gradient-end: 194 73% 90%;
   --surface-gradient: linear-gradient(to bottom, hsl(var(--surface-gradient-start)), hsl(var(--surface-gradient-end)));
@@ -142,6 +145,9 @@
     --color-session-path-17: 267 36% 68%;
     --color-session-path-18: 256 39% 68%;
     --color-session-path-19: 248 42% 66%;
+    --action-primary-fg: 240 5.9% 10%;
+    --action-tile-bg: var(--color-surface-card);
+    --action-tile-fg: 0 0% 98%;
     --surface-gradient-start: 202 26% 20%;
     --surface-gradient-end: 202 24% 14%;
     --surface-gradient: linear-gradient(to bottom, hsl(var(--surface-gradient-start)), hsl(var(--surface-gradient-end)));
