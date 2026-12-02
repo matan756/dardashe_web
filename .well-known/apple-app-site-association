@@ -8,7 +8,6 @@
           "/auth/*",
           "/login",
           "/signup-confirmed",
-          "/signup_confirmed.html",
           "/reset-password/*"
         ]
       },
@@ -18,7 +17,6 @@
           "/auth/*",
           "/login",
           "/signup-confirmed",
-          "/signup_confirmed.html",
           "/reset-password/*"
         ]
       }
